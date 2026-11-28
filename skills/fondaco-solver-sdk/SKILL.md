@@ -13,9 +13,10 @@ their fee outputs, DUST sponsorship, jobs, ladders and inventory. Reference:
 
 ## Start against the mock relay
 
-No relay, chain or account is needed:
+No relay, chain or account is needed, only the SDK repository:
 
 ```bash
+git clone https://github.com/fondaco-network/fondaco-sdk.git && cd fondaco-sdk
 npm ci && npm run build
 npm run fondaco-solver -- gate-check                 # a dry-run solver on 50 requests, then the admission checks
 npm run fondaco-solver -- dev --requests 5           # quotes and real fills on an in-process devnet (mock proofs)

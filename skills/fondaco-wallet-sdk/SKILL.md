@@ -14,7 +14,9 @@ relay's signed receipt. It runs in browsers and in Node 22 with the global `fetc
 ## Start in demo mode
 
 Always get the flow working in demo mode first: it needs no relay, app key, wallet or
-test tokens, and its checks, state names and errors are the production relay's.
+test tokens, and its checks, state names and errors are the production relay's. The SDK is
+not on npm yet: clone https://github.com/fondaco-network/fondaco-sdk and run
+`npm ci && npm run build` there.
 
 ```ts
 import { SwapClient, DemoWallet } from '@fondaco/wallet-sdk';

@@ -1,0 +1,393 @@
+{
+  "$comment": "Privacy levels (docs/privacy-levels.md §2–§3): a request's level against its pair's kinds. `relay` is what POST /api/v2/rfq answers (it never rewrites a pair: an unshielded side is refused, naming `shieldedPair` when every unshielded side has a registered shielded form); `sdk` is what SwapClient.quote resolves before it asks (an unshielded side becomes its shielded form, when there is one). Hand-written; checked by apps/relay/test/si_relay/privacy_test.exs and packages/wallet-sdk/test/privacy.test.ts.",
+  "levels": [
+    "public",
+    "shielded",
+    "compliant"
+  ],
+  "tokens": [
+    {
+      "symbol": "USDM",
+      "kind": "shielded"
+    },
+    {
+      "symbol": "NIGHT",
+      "kind": "unshielded"
+    },
+    {
+      "symbol": "SNIGHT",
+      "kind": "shielded"
+    },
+    {
+      "symbol": "tsSIT",
+      "kind": "shielded"
+    },
+    {
+      "symbol": "tSIT",
+      "kind": "unshielded"
+    }
+  ],
+  "cases": [
+    {
+      "name": "absent is public",
+      "pair": {
+        "give": "USDM",
+        "want": "NIGHT"
+      },
+      "shieldedForms": {
+        "NIGHT": "SNIGHT"
+      },
+      "relay": {
+        "ok": true,
+        "privacy": "public"
+      },
+      "sdk": {
+        "ok": true,
+        "privacy": "public",
+        "pair": {
+          "give": "USDM",
+          "want": "NIGHT"
+        }
+      }
+    },
+    {
+      "name": "public buy of NIGHT",
+      "pair": {
+        "give": "USDM",
+        "want": "NIGHT"
+      },
+      "shieldedForms": {
+        "NIGHT": "SNIGHT"
+      },
+      "privacy": "public",
+      "relay": {
+        "ok": true,
+        "privacy": "public"
+      },
+      "sdk": {
+        "ok": true,
+        "privacy": "public",
+        "pair": {
+          "give": "USDM",
+          "want": "NIGHT"
+        }
+      }
+    },
+    {
+      "name": "public sell of NIGHT",
+      "pair": {
+        "give": "NIGHT",
+        "want": "USDM"
+      },
+      "shieldedForms": {},
+      "privacy": "public",
+      "relay": {
+        "ok": true,
+        "privacy": "public"
+      },
+      "sdk": {
+        "ok": true,
+        "privacy": "public",
+        "pair": {
+          "give": "NIGHT",
+          "want": "USDM"
+        }
+      }
+    },
+    {
+      "name": "shielded pair",
+      "pair": {
+        "give": "USDM",
+        "want": "tsSIT"
+      },
+      "shieldedForms": {},
+      "privacy": "shielded",
+      "relay": {
+        "ok": true,
+        "privacy": "shielded"
+      },
+      "sdk": {
+        "ok": true,
+        "privacy": "shielded",
+        "pair": {
+          "give": "USDM",
+          "want": "tsSIT"
+        }
+      }
+    },
+    {
+      "name": "compliant shielded pair",
+      "pair": {
+        "give": "tsSIT",
+        "want": "USDM"
+      },
+      "shieldedForms": {},
+      "privacy": "compliant",
+      "relay": {
+        "ok": true,
+        "privacy": "compliant"
+      },
+      "sdk": {
+        "ok": true,
+        "privacy": "compliant",
+        "pair": {
+          "give": "tsSIT",
+          "want": "USDM"
+        }
+      }
+    },
+    {
+      "name": "shielded buy of NIGHT with SNIGHT listed",
+      "pair": {
+        "give": "USDM",
+        "want": "NIGHT"
+      },
+      "shieldedForms": {
+        "NIGHT": "SNIGHT"
+      },
+      "privacy": "shielded",
+      "relay": {
+        "ok": false,
+        "status": 400,
+        "code": "privacy_unavailable",
+        "privacy": "shielded",
+        "unshielded": [
+          "want"
+        ],
+        "shieldedPair": {
+          "give": "USDM",
+          "want": "SNIGHT"
+        }
+      },
+      "sdk": {
+        "ok": true,
+        "privacy": "shielded",
+        "pair": {
+          "give": "USDM",
+          "want": "SNIGHT"
+        }
+      }
+    },
+    {
+      "name": "shielded sell of NIGHT with SNIGHT listed",
+      "pair": {
+        "give": "NIGHT",
+        "want": "USDM"
+      },
+      "shieldedForms": {
+        "NIGHT": "SNIGHT"
+      },
+      "privacy": "shielded",
+      "relay": {
+        "ok": false,
+        "status": 400,
+        "code": "privacy_unavailable",
+        "privacy": "shielded",
+        "unshielded": [
+          "give"
+        ],
+        "shieldedPair": {
+          "give": "SNIGHT",
+          "want": "USDM"
+        }
+      },
+      "sdk": {
+        "ok": true,
+        "privacy": "shielded",
+        "pair": {
+          "give": "SNIGHT",
+          "want": "USDM"
+        }
+      }
+    },
+    {
+      "name": "compliant buy of NIGHT with SNIGHT listed",
+      "pair": {
+        "give": "USDM",
+        "want": "NIGHT"
+      },
+      "shieldedForms": {
+        "NIGHT": "SNIGHT"
+      },
+      "privacy": "compliant",
+      "relay": {
+        "ok": false,
+        "status": 400,
+        "code": "privacy_unavailable",
+        "privacy": "compliant",
+        "unshielded": [
+          "want"
+        ],
+        "shieldedPair": {
+          "give": "USDM",
+          "want": "SNIGHT"
+        }
+      },
+      "sdk": {
+        "ok": true,
+        "privacy": "compliant",
+        "pair": {
+          "give": "USDM",
+          "want": "SNIGHT"
+        }
+      }
+    },
+    {
+      "name": "shielded buy of NIGHT before SNIGHT is listed",
+      "pair": {
+        "give": "USDM",
+        "want": "NIGHT"
+      },
+      "shieldedForms": {},
+      "privacy": "shielded",
+      "relay": {
+        "ok": false,
+        "status": 400,
+        "code": "privacy_unavailable",
+        "privacy": "shielded",
+        "unshielded": [
+          "want"
+        ],
+        "shieldedPair": null
+      },
+      "sdk": {
+        "ok": false,
+        "error": "privacy_unavailable",
+        "shieldedPair": null
+      }
+    },
+    {
+      "name": "shielded with an unshielded token that has no form",
+      "pair": {
+        "give": "tSIT",
+        "want": "tsSIT"
+      },
+      "shieldedForms": {
+        "NIGHT": "SNIGHT"
+      },
+      "privacy": "shielded",
+      "relay": {
+        "ok": false,
+        "status": 400,
+        "code": "privacy_unavailable",
+        "privacy": "shielded",
+        "unshielded": [
+          "give"
+        ],
+        "shieldedPair": null
+      },
+      "sdk": {
+        "ok": false,
+        "error": "privacy_unavailable",
+        "shieldedPair": null
+      }
+    },
+    {
+      "name": "both sides unshielded, one without a form",
+      "pair": {
+        "give": "tSIT",
+        "want": "NIGHT"
+      },
+      "shieldedForms": {
+        "NIGHT": "SNIGHT"
+      },
+      "privacy": "shielded",
+      "relay": {
+        "ok": false,
+        "status": 400,
+        "code": "privacy_unavailable",
+        "privacy": "shielded",
+        "unshielded": [
+          "give",
+          "want"
+        ],
+        "shieldedPair": null
+      },
+      "sdk": {
+        "ok": false,
+        "error": "privacy_unavailable",
+        "shieldedPair": null
+      }
+    },
+    {
+      "name": "the shielded form is the other side",
+      "pair": {
+        "give": "NIGHT",
+        "want": "SNIGHT"
+      },
+      "shieldedForms": {
+        "NIGHT": "SNIGHT"
+      },
+      "privacy": "shielded",
+      "relay": {
+        "ok": false,
+        "status": 400,
+        "code": "privacy_unavailable",
+        "privacy": "shielded",
+        "unshielded": [
+          "give"
+        ],
+        "shieldedPair": null
+      },
+      "sdk": {
+        "ok": false,
+        "error": "privacy_unavailable",
+        "shieldedPair": null
+      }
+    },
+    {
+      "name": "not a level",
+      "pair": {
+        "give": "USDM",
+        "want": "tsSIT"
+      },
+      "shieldedForms": {},
+      "privacy": "private",
+      "relay": {
+        "ok": false,
+        "status": 400,
+        "code": "bad_privacy"
+      },
+      "sdk": {
+        "ok": false,
+        "error": "bad_privacy"
+      }
+    },
+    {
+      "name": "not a string",
+      "pair": {
+        "give": "USDM",
+        "want": "tsSIT"
+      },
+      "shieldedForms": {},
+      "privacy": "shielded ",
+      "relay": {
+        "ok": false,
+        "status": 400,
+        "code": "bad_privacy"
+      },
+      "sdk": {
+        "ok": false,
+        "error": "bad_privacy"
+      }
+    },
+    {
+      "name": "a number is not a level",
+      "privacy": 1,
+      "pair": {
+        "give": "USDM",
+        "want": "tsSIT"
+      },
+      "shieldedForms": {},
+      "relay": {
+        "ok": false,
+        "status": 400,
+        "code": "bad_privacy"
+      },
+      "sdk": {
+        "ok": false,
+        "error": "bad_privacy"
+      }
+    }
+  ]
+}

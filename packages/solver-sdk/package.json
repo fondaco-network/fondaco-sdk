@@ -1,0 +1,42 @@
+{
+  "name": "@fondaco/solver-sdk",
+  "version": "0.1.0",
+  "description": "Solver SDK 1.0: the package a solver installs. The Relay 1.0 client, signed quotes and ladders, the job runner, maker legs, DUST sponsorship, inventory and the exit policy; MockRelay and the fondaco-solver CLI for development.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fondaco-network/fondaco-sdk.git",
+    "directory": "packages/solver-sdk"
+  },
+  "homepage": "https://github.com/fondaco-network/fondaco-sdk/tree/main/packages/solver-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/fondaco-network/fondaco-sdk/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    }
+  },
+  "bin": {
+    "fondaco-solver": "./dist/src/cli.js"
+  },
+  "files": [
+    "dist/src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@polkadot/api": "16.5.6",
+    "@fondaco/devnet": "0.1.0",
+    "@fondaco/ledger-kit": "0.1.0",
+    "@fondaco/protocol": "0.1.0"
+  }
+}

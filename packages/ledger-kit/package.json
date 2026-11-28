@@ -1,0 +1,46 @@
+{
+  "name": "@fondaco/ledger-kit",
+  "version": "0.1.0",
+  "description": "Ledger access for the engine, wallet and devnet: the ledger-9 WASM, offer inspection (§6.3), shielded and DUST wallets, devnet client, and the indexer's GraphQL client for public networks.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fondaco-network/fondaco-sdk.git",
+    "directory": "packages/ledger-kit"
+  },
+  "homepage": "https://github.com/fondaco-network/fondaco-sdk/tree/main/packages/ledger-kit#readme",
+  "bugs": {
+    "url": "https://github.com/fondaco-network/fondaco-sdk/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    },
+    "./graphql": {
+      "types": "./dist/src/graphql.d.ts",
+      "default": "./dist/src/graphql.js"
+    },
+    "./unshielded": {
+      "types": "./dist/src/unshielded.d.ts",
+      "default": "./dist/src/unshielded.js"
+    }
+  },
+  "files": [
+    "dist/src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@fondaco/protocol": "0.1.0",
+    "@midnightntwrk/ledger-v9": "1.0.1",
+    "graphql-ws": "6.4.1"
+  }
+}

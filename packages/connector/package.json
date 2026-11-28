@@ -1,0 +1,38 @@
+{
+  "name": "@fondaco/connector",
+  "version": "0.1.0",
+  "description": "Thin browser library over the Midnight dApp connector: wallet detection, connect, the lowest common subset of calls, per-wallet profiles and error mapping. The dApp connector API 4.0.1 types are vendored (src/dapp-connector-api.ts).",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fondaco-network/fondaco-sdk.git",
+    "directory": "packages/connector"
+  },
+  "homepage": "https://github.com/fondaco-network/fondaco-sdk/tree/main/packages/connector#readme",
+  "bugs": {
+    "url": "https://github.com/fondaco-network/fondaco-sdk/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    }
+  },
+  "files": [
+    "dist/src",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSE-APACHE-2.0"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@fondaco/protocol": "0.1.0"
+  }
+}

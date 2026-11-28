@@ -1,0 +1,22 @@
+# Build, test, and run both quickstarts headless on every push and pull request.
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      # The wallet quickstart (demo mode) and the solver quickstart (Python pricer, mock relay).
+      - run: npm run quickstart

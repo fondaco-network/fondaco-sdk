@@ -1,0 +1,509 @@
+{
+  "description": "The relay's fill receipt (`si:fill-receipt:v1`), signed as the envelope is. Not part of the MIP draft.",
+  "relaySecret": "2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e",
+  "receipt": {
+    "network": "preprod",
+    "relay": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483",
+    "fillId": "fl_home-1_0a1b2c3d4e5f",
+    "requestId": "rq_home-1_0a1b2c3d4e5f",
+    "quoteDigest": "9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c",
+    "pair": {
+      "give": {
+        "token": "fecaec9f21656685e2c137e9c62058905c58774b848116eb4a1d158e86eaa219",
+        "type": "SHIELDED"
+      },
+      "want": {
+        "token": "29fd227d505963e737b480120abe126d6ee5e00e4e5c51fcd331d170bb31bc01",
+        "type": "SHIELDED"
+      }
+    },
+    "giveAmount": "25000000",
+    "wantAmount": "24910000",
+    "feeAmounts": {
+      "protocol": "10000",
+      "app": "30000"
+    },
+    "settlement": "user_offer",
+    "solverId": "maker-1",
+    "privacy": "compliant",
+    "txId": "c6740016c4bbcc1d9ebf0e6fde1225209cf00dcc24f030390226963928124b4f",
+    "finalizedAt": 1795868681833,
+    "relaySig": {
+      "scheme": "ecdsa_secp256k1_sha256",
+      "signature": "8a1b7c7d3fe6d1a4d6a7d3342807aa858949d970b2ae58452bdceea9048fda0a2d430708f31b3cd9a4dce82a4db0e61a324238904dfb8799be014c44326362ae",
+      "verifyingKey": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483"
+    }
+  },
+  "payloadHex": "0000001273693a66696c6c2d726563656970743a76310000000770726570726f640000004230336439386137646566363765383337303131386636333636323064306265303865643633333434646636383038326234663266313834346537636536303134383300000016666c5f686f6d652d315f3061316232633364346535660000001672715f686f6d652d315f306131623263336434653566000000403963396339633963396339633963396339633963396339633963396339633963396339633963396339633963396339633963396339633963396339633963396300000008534849454c444544000000406665636165633966323136353636383565326331333765396336323035383930356335383737346238343831313665623461316431353865383665616132313900000008534849454c44454400000040323966643232376435303539363365373337623438303132306162653132366436656535653030653465356335316663643333316431373062623331626330310000000832353030303030300000000832343931303030300000000531303030300000000533303030300000000a757365725f6f66666572000000076d616b65722d3100000009636f6d706c69616e7400000040633637343030313663346262636331643965626630653666646531323235323039636630306463633234663033303339303232363936333932383132346234660000000d31373935383638363831383333",
+  "digest": "31ad732185ace712eda08782f1565b1ccd64f86432bc39607979598853b1e4ef",
+  "rejected": [
+    {
+      "field": "fillId",
+      "receipt": {
+        "network": "preprod",
+        "relay": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483",
+        "fillId": "fl_home-1_ffffffffffff",
+        "requestId": "rq_home-1_0a1b2c3d4e5f",
+        "quoteDigest": "9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c",
+        "pair": {
+          "give": {
+            "token": "fecaec9f21656685e2c137e9c62058905c58774b848116eb4a1d158e86eaa219",
+            "type": "SHIELDED"
+          },
+          "want": {
+            "token": "29fd227d505963e737b480120abe126d6ee5e00e4e5c51fcd331d170bb31bc01",
+            "type": "SHIELDED"
+          }
+        },
+        "giveAmount": "25000000",
+        "wantAmount": "24910000",
+        "feeAmounts": {
+          "protocol": "10000",
+          "app": "30000"
+        },
+        "settlement": "user_offer",
+        "solverId": "maker-1",
+        "privacy": "compliant",
+        "txId": "c6740016c4bbcc1d9ebf0e6fde1225209cf00dcc24f030390226963928124b4f",
+        "finalizedAt": 1795868681833,
+        "relaySig": {
+          "scheme": "ecdsa_secp256k1_sha256",
+          "signature": "8a1b7c7d3fe6d1a4d6a7d3342807aa858949d970b2ae58452bdceea9048fda0a2d430708f31b3cd9a4dce82a4db0e61a324238904dfb8799be014c44326362ae",
+          "verifyingKey": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483"
+        }
+      }
+    },
+    {
+      "field": "requestId",
+      "receipt": {
+        "network": "preprod",
+        "relay": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483",
+        "fillId": "fl_home-1_0a1b2c3d4e5f",
+        "requestId": "rq_home-1_ffffffffffff",
+        "quoteDigest": "9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c",
+        "pair": {
+          "give": {
+            "token": "fecaec9f21656685e2c137e9c62058905c58774b848116eb4a1d158e86eaa219",
+            "type": "SHIELDED"
+          },
+          "want": {
+            "token": "29fd227d505963e737b480120abe126d6ee5e00e4e5c51fcd331d170bb31bc01",
+            "type": "SHIELDED"
+          }
+        },
+        "giveAmount": "25000000",
+        "wantAmount": "24910000",
+        "feeAmounts": {
+          "protocol": "10000",
+          "app": "30000"
+        },
+        "settlement": "user_offer",
+        "solverId": "maker-1",
+        "privacy": "compliant",
+        "txId": "c6740016c4bbcc1d9ebf0e6fde1225209cf00dcc24f030390226963928124b4f",
+        "finalizedAt": 1795868681833,
+        "relaySig": {
+          "scheme": "ecdsa_secp256k1_sha256",
+          "signature": "8a1b7c7d3fe6d1a4d6a7d3342807aa858949d970b2ae58452bdceea9048fda0a2d430708f31b3cd9a4dce82a4db0e61a324238904dfb8799be014c44326362ae",
+          "verifyingKey": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483"
+        }
+      }
+    },
+    {
+      "field": "quoteDigest",
+      "receipt": {
+        "network": "preprod",
+        "relay": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483",
+        "fillId": "fl_home-1_0a1b2c3d4e5f",
+        "requestId": "rq_home-1_0a1b2c3d4e5f",
+        "quoteDigest": "9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d",
+        "pair": {
+          "give": {
+            "token": "fecaec9f21656685e2c137e9c62058905c58774b848116eb4a1d158e86eaa219",
+            "type": "SHIELDED"
+          },
+          "want": {
+            "token": "29fd227d505963e737b480120abe126d6ee5e00e4e5c51fcd331d170bb31bc01",
+            "type": "SHIELDED"
+          }
+        },
+        "giveAmount": "25000000",
+        "wantAmount": "24910000",
+        "feeAmounts": {
+          "protocol": "10000",
+          "app": "30000"
+        },
+        "settlement": "user_offer",
+        "solverId": "maker-1",
+        "privacy": "compliant",
+        "txId": "c6740016c4bbcc1d9ebf0e6fde1225209cf00dcc24f030390226963928124b4f",
+        "finalizedAt": 1795868681833,
+        "relaySig": {
+          "scheme": "ecdsa_secp256k1_sha256",
+          "signature": "8a1b7c7d3fe6d1a4d6a7d3342807aa858949d970b2ae58452bdceea9048fda0a2d430708f31b3cd9a4dce82a4db0e61a324238904dfb8799be014c44326362ae",
+          "verifyingKey": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483"
+        }
+      }
+    },
+    {
+      "field": "wantAmount",
+      "receipt": {
+        "network": "preprod",
+        "relay": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483",
+        "fillId": "fl_home-1_0a1b2c3d4e5f",
+        "requestId": "rq_home-1_0a1b2c3d4e5f",
+        "quoteDigest": "9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c",
+        "pair": {
+          "give": {
+            "token": "fecaec9f21656685e2c137e9c62058905c58774b848116eb4a1d158e86eaa219",
+            "type": "SHIELDED"
+          },
+          "want": {
+            "token": "29fd227d505963e737b480120abe126d6ee5e00e4e5c51fcd331d170bb31bc01",
+            "type": "SHIELDED"
+          }
+        },
+        "giveAmount": "25000000",
+        "wantAmount": "24910001",
+        "feeAmounts": {
+          "protocol": "10000",
+          "app": "30000"
+        },
+        "settlement": "user_offer",
+        "solverId": "maker-1",
+        "privacy": "compliant",
+        "txId": "c6740016c4bbcc1d9ebf0e6fde1225209cf00dcc24f030390226963928124b4f",
+        "finalizedAt": 1795868681833,
+        "relaySig": {
+          "scheme": "ecdsa_secp256k1_sha256",
+          "signature": "8a1b7c7d3fe6d1a4d6a7d3342807aa858949d970b2ae58452bdceea9048fda0a2d430708f31b3cd9a4dce82a4db0e61a324238904dfb8799be014c44326362ae",
+          "verifyingKey": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483"
+        }
+      }
+    },
+    {
+      "field": "giveAmount",
+      "receipt": {
+        "network": "preprod",
+        "relay": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483",
+        "fillId": "fl_home-1_0a1b2c3d4e5f",
+        "requestId": "rq_home-1_0a1b2c3d4e5f",
+        "quoteDigest": "9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c",
+        "pair": {
+          "give": {
+            "token": "fecaec9f21656685e2c137e9c62058905c58774b848116eb4a1d158e86eaa219",
+            "type": "SHIELDED"
+          },
+          "want": {
+            "token": "29fd227d505963e737b480120abe126d6ee5e00e4e5c51fcd331d170bb31bc01",
+            "type": "SHIELDED"
+          }
+        },
+        "giveAmount": "25000001",
+        "wantAmount": "24910000",
+        "feeAmounts": {
+          "protocol": "10000",
+          "app": "30000"
+        },
+        "settlement": "user_offer",
+        "solverId": "maker-1",
+        "privacy": "compliant",
+        "txId": "c6740016c4bbcc1d9ebf0e6fde1225209cf00dcc24f030390226963928124b4f",
+        "finalizedAt": 1795868681833,
+        "relaySig": {
+          "scheme": "ecdsa_secp256k1_sha256",
+          "signature": "8a1b7c7d3fe6d1a4d6a7d3342807aa858949d970b2ae58452bdceea9048fda0a2d430708f31b3cd9a4dce82a4db0e61a324238904dfb8799be014c44326362ae",
+          "verifyingKey": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483"
+        }
+      }
+    },
+    {
+      "field": "feeAmounts",
+      "receipt": {
+        "network": "preprod",
+        "relay": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483",
+        "fillId": "fl_home-1_0a1b2c3d4e5f",
+        "requestId": "rq_home-1_0a1b2c3d4e5f",
+        "quoteDigest": "9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c",
+        "pair": {
+          "give": {
+            "token": "fecaec9f21656685e2c137e9c62058905c58774b848116eb4a1d158e86eaa219",
+            "type": "SHIELDED"
+          },
+          "want": {
+            "token": "29fd227d505963e737b480120abe126d6ee5e00e4e5c51fcd331d170bb31bc01",
+            "type": "SHIELDED"
+          }
+        },
+        "giveAmount": "25000000",
+        "wantAmount": "24910000",
+        "feeAmounts": {
+          "protocol": "10000",
+          "app": "0"
+        },
+        "settlement": "user_offer",
+        "solverId": "maker-1",
+        "privacy": "compliant",
+        "txId": "c6740016c4bbcc1d9ebf0e6fde1225209cf00dcc24f030390226963928124b4f",
+        "finalizedAt": 1795868681833,
+        "relaySig": {
+          "scheme": "ecdsa_secp256k1_sha256",
+          "signature": "8a1b7c7d3fe6d1a4d6a7d3342807aa858949d970b2ae58452bdceea9048fda0a2d430708f31b3cd9a4dce82a4db0e61a324238904dfb8799be014c44326362ae",
+          "verifyingKey": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483"
+        }
+      }
+    },
+    {
+      "field": "settlement",
+      "receipt": {
+        "network": "preprod",
+        "relay": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483",
+        "fillId": "fl_home-1_0a1b2c3d4e5f",
+        "requestId": "rq_home-1_0a1b2c3d4e5f",
+        "quoteDigest": "9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c",
+        "pair": {
+          "give": {
+            "token": "fecaec9f21656685e2c137e9c62058905c58774b848116eb4a1d158e86eaa219",
+            "type": "SHIELDED"
+          },
+          "want": {
+            "token": "29fd227d505963e737b480120abe126d6ee5e00e4e5c51fcd331d170bb31bc01",
+            "type": "SHIELDED"
+          }
+        },
+        "giveAmount": "25000000",
+        "wantAmount": "24910000",
+        "feeAmounts": {
+          "protocol": "10000",
+          "app": "30000"
+        },
+        "settlement": "solver_offer",
+        "solverId": "maker-1",
+        "privacy": "compliant",
+        "txId": "c6740016c4bbcc1d9ebf0e6fde1225209cf00dcc24f030390226963928124b4f",
+        "finalizedAt": 1795868681833,
+        "relaySig": {
+          "scheme": "ecdsa_secp256k1_sha256",
+          "signature": "8a1b7c7d3fe6d1a4d6a7d3342807aa858949d970b2ae58452bdceea9048fda0a2d430708f31b3cd9a4dce82a4db0e61a324238904dfb8799be014c44326362ae",
+          "verifyingKey": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483"
+        }
+      }
+    },
+    {
+      "field": "solverId",
+      "receipt": {
+        "network": "preprod",
+        "relay": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483",
+        "fillId": "fl_home-1_0a1b2c3d4e5f",
+        "requestId": "rq_home-1_0a1b2c3d4e5f",
+        "quoteDigest": "9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c",
+        "pair": {
+          "give": {
+            "token": "fecaec9f21656685e2c137e9c62058905c58774b848116eb4a1d158e86eaa219",
+            "type": "SHIELDED"
+          },
+          "want": {
+            "token": "29fd227d505963e737b480120abe126d6ee5e00e4e5c51fcd331d170bb31bc01",
+            "type": "SHIELDED"
+          }
+        },
+        "giveAmount": "25000000",
+        "wantAmount": "24910000",
+        "feeAmounts": {
+          "protocol": "10000",
+          "app": "30000"
+        },
+        "settlement": "user_offer",
+        "solverId": "ext-alpha",
+        "privacy": "compliant",
+        "txId": "c6740016c4bbcc1d9ebf0e6fde1225209cf00dcc24f030390226963928124b4f",
+        "finalizedAt": 1795868681833,
+        "relaySig": {
+          "scheme": "ecdsa_secp256k1_sha256",
+          "signature": "8a1b7c7d3fe6d1a4d6a7d3342807aa858949d970b2ae58452bdceea9048fda0a2d430708f31b3cd9a4dce82a4db0e61a324238904dfb8799be014c44326362ae",
+          "verifyingKey": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483"
+        }
+      }
+    },
+    {
+      "field": "privacy",
+      "receipt": {
+        "network": "preprod",
+        "relay": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483",
+        "fillId": "fl_home-1_0a1b2c3d4e5f",
+        "requestId": "rq_home-1_0a1b2c3d4e5f",
+        "quoteDigest": "9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c",
+        "pair": {
+          "give": {
+            "token": "fecaec9f21656685e2c137e9c62058905c58774b848116eb4a1d158e86eaa219",
+            "type": "SHIELDED"
+          },
+          "want": {
+            "token": "29fd227d505963e737b480120abe126d6ee5e00e4e5c51fcd331d170bb31bc01",
+            "type": "SHIELDED"
+          }
+        },
+        "giveAmount": "25000000",
+        "wantAmount": "24910000",
+        "feeAmounts": {
+          "protocol": "10000",
+          "app": "30000"
+        },
+        "settlement": "user_offer",
+        "solverId": "maker-1",
+        "privacy": "public",
+        "txId": "c6740016c4bbcc1d9ebf0e6fde1225209cf00dcc24f030390226963928124b4f",
+        "finalizedAt": 1795868681833,
+        "relaySig": {
+          "scheme": "ecdsa_secp256k1_sha256",
+          "signature": "8a1b7c7d3fe6d1a4d6a7d3342807aa858949d970b2ae58452bdceea9048fda0a2d430708f31b3cd9a4dce82a4db0e61a324238904dfb8799be014c44326362ae",
+          "verifyingKey": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483"
+        }
+      }
+    },
+    {
+      "field": "txId",
+      "receipt": {
+        "network": "preprod",
+        "relay": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483",
+        "fillId": "fl_home-1_0a1b2c3d4e5f",
+        "requestId": "rq_home-1_0a1b2c3d4e5f",
+        "quoteDigest": "9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c",
+        "pair": {
+          "give": {
+            "token": "fecaec9f21656685e2c137e9c62058905c58774b848116eb4a1d158e86eaa219",
+            "type": "SHIELDED"
+          },
+          "want": {
+            "token": "29fd227d505963e737b480120abe126d6ee5e00e4e5c51fcd331d170bb31bc01",
+            "type": "SHIELDED"
+          }
+        },
+        "giveAmount": "25000000",
+        "wantAmount": "24910000",
+        "feeAmounts": {
+          "protocol": "10000",
+          "app": "30000"
+        },
+        "settlement": "user_offer",
+        "solverId": "maker-1",
+        "privacy": "compliant",
+        "txId": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "finalizedAt": 1795868681833,
+        "relaySig": {
+          "scheme": "ecdsa_secp256k1_sha256",
+          "signature": "8a1b7c7d3fe6d1a4d6a7d3342807aa858949d970b2ae58452bdceea9048fda0a2d430708f31b3cd9a4dce82a4db0e61a324238904dfb8799be014c44326362ae",
+          "verifyingKey": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483"
+        }
+      }
+    },
+    {
+      "field": "finalizedAt",
+      "receipt": {
+        "network": "preprod",
+        "relay": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483",
+        "fillId": "fl_home-1_0a1b2c3d4e5f",
+        "requestId": "rq_home-1_0a1b2c3d4e5f",
+        "quoteDigest": "9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c",
+        "pair": {
+          "give": {
+            "token": "fecaec9f21656685e2c137e9c62058905c58774b848116eb4a1d158e86eaa219",
+            "type": "SHIELDED"
+          },
+          "want": {
+            "token": "29fd227d505963e737b480120abe126d6ee5e00e4e5c51fcd331d170bb31bc01",
+            "type": "SHIELDED"
+          }
+        },
+        "giveAmount": "25000000",
+        "wantAmount": "24910000",
+        "feeAmounts": {
+          "protocol": "10000",
+          "app": "30000"
+        },
+        "settlement": "user_offer",
+        "solverId": "maker-1",
+        "privacy": "compliant",
+        "txId": "c6740016c4bbcc1d9ebf0e6fde1225209cf00dcc24f030390226963928124b4f",
+        "finalizedAt": 1795868681834,
+        "relaySig": {
+          "scheme": "ecdsa_secp256k1_sha256",
+          "signature": "8a1b7c7d3fe6d1a4d6a7d3342807aa858949d970b2ae58452bdceea9048fda0a2d430708f31b3cd9a4dce82a4db0e61a324238904dfb8799be014c44326362ae",
+          "verifyingKey": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483"
+        }
+      }
+    },
+    {
+      "field": "pair",
+      "receipt": {
+        "network": "preprod",
+        "relay": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483",
+        "fillId": "fl_home-1_0a1b2c3d4e5f",
+        "requestId": "rq_home-1_0a1b2c3d4e5f",
+        "quoteDigest": "9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c",
+        "pair": {
+          "give": {
+            "token": "fecaec9f21656685e2c137e9c62058905c58774b848116eb4a1d158e86eaa219",
+            "type": "SHIELDED"
+          },
+          "want": {
+            "token": "29fd227d505963e737b480120abe126d6ee5e00e4e5c51fcd331d170bb31bc01",
+            "type": "UNSHIELDED"
+          }
+        },
+        "giveAmount": "25000000",
+        "wantAmount": "24910000",
+        "feeAmounts": {
+          "protocol": "10000",
+          "app": "30000"
+        },
+        "settlement": "user_offer",
+        "solverId": "maker-1",
+        "privacy": "compliant",
+        "txId": "c6740016c4bbcc1d9ebf0e6fde1225209cf00dcc24f030390226963928124b4f",
+        "finalizedAt": 1795868681833,
+        "relaySig": {
+          "scheme": "ecdsa_secp256k1_sha256",
+          "signature": "8a1b7c7d3fe6d1a4d6a7d3342807aa858949d970b2ae58452bdceea9048fda0a2d430708f31b3cd9a4dce82a4db0e61a324238904dfb8799be014c44326362ae",
+          "verifyingKey": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483"
+        }
+      }
+    },
+    {
+      "field": "network",
+      "receipt": {
+        "network": "mainnet",
+        "relay": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483",
+        "fillId": "fl_home-1_0a1b2c3d4e5f",
+        "requestId": "rq_home-1_0a1b2c3d4e5f",
+        "quoteDigest": "9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c",
+        "pair": {
+          "give": {
+            "token": "fecaec9f21656685e2c137e9c62058905c58774b848116eb4a1d158e86eaa219",
+            "type": "SHIELDED"
+          },
+          "want": {
+            "token": "29fd227d505963e737b480120abe126d6ee5e00e4e5c51fcd331d170bb31bc01",
+            "type": "SHIELDED"
+          }
+        },
+        "giveAmount": "25000000",
+        "wantAmount": "24910000",
+        "feeAmounts": {
+          "protocol": "10000",
+          "app": "30000"
+        },
+        "settlement": "user_offer",
+        "solverId": "maker-1",
+        "privacy": "compliant",
+        "txId": "c6740016c4bbcc1d9ebf0e6fde1225209cf00dcc24f030390226963928124b4f",
+        "finalizedAt": 1795868681833,
+        "relaySig": {
+          "scheme": "ecdsa_secp256k1_sha256",
+          "signature": "8a1b7c7d3fe6d1a4d6a7d3342807aa858949d970b2ae58452bdceea9048fda0a2d430708f31b3cd9a4dce82a4db0e61a324238904dfb8799be014c44326362ae",
+          "verifyingKey": "03d98a7def67e8370118f636620d0be08ed63344df68082b4f2f1844e7ce601483"
+        }
+      }
+    }
+  ]
+}

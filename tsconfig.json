@@ -1,0 +1,23 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "packages/protocol"
+    },
+    {
+      "path": "packages/connector"
+    },
+    {
+      "path": "packages/ledger-kit"
+    },
+    {
+      "path": "packages/devnet"
+    },
+    {
+      "path": "packages/wallet-sdk"
+    },
+    {
+      "path": "packages/solver-sdk"
+    }
+  ]
+}

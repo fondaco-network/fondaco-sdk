@@ -1,0 +1,38 @@
+{
+  "name": "fondaco-sdk",
+  "private": true,
+  "type": "module",
+  "description": "Fondaco SDK: the wallet and solver SDKs, the protocol, the ledger kit and a local devnet, with runnable quickstarts.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fondaco-network/fondaco-sdk.git"
+  },
+  "workspaces": [
+    "packages/protocol",
+    "packages/connector",
+    "packages/ledger-kit",
+    "packages/devnet",
+    "packages/wallet-sdk",
+    "packages/solver-sdk"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "tsc -b --clean",
+    "test": "npm run build && node --test --test-concurrency=1 'packages/*/dist/test/*.test.js'",
+    "quickstart": "node scripts/quickstart.mjs",
+    "fondaco-solver": "node packages/solver-sdk/dist/src/cli.js",
+    "devnet": "node packages/devnet/dist/src/main.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.0"
+  },
+  "overrides": {
+    "@midnightntwrk/ledger-v9": "1.0.1",
+    "@midnightntwrk/onchain-runtime-v4": "4.0.1"
+  }
+}

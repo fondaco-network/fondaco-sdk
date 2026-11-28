@@ -1,0 +1,34 @@
+# Fondaco SDK
+
+> Fondaco is a request-for-quote network on Midnight: a wallet asks the relay for a price, solvers compete with signed, binding quotes, the relay attests them, and the fill settles on chain either through the solver's leg (`solver_offer`) or as a job on the user's own offer (`user_offer`). Wallets and apps integrate with `@fondaco/wallet-sdk`, solvers with `@fondaco/solver-sdk`. Both have a demo mode that needs nothing but this repository.
+
+Start in demo mode: the checks, state names and error shapes are the production relay's, and what is faked is listed in "What is mocked". Amounts are base-unit strings or bigints (6 decimals for USDM and NIGHT). Never pin the demo keys outside demo mode. The packages are pre-1.0 and not on npm yet: use them from a checkout (`npm ci && npm run build`).
+
+## Quickstarts
+
+- [Wallet quickstart](examples/wallet-quickstart/README.md): a swap in demo mode, in Node and in a browser page; `SwapClient({ mode: 'demo' })` and `DemoWallet`
+- [Solver quickstart](examples/solver-quickstart/README.md): a Python pricing webhook, a TypeScript shell, `MockRelay`, the admission checks
+- [Embed in 5 minutes](docs/devex/embed-in-5-minutes.md): the swap page in an iframe, attributed to your app
+- [What is mocked](docs/devex/what-is-mocked.md): exactly what demo mode and the mock relay fake
+
+## Packages
+
+- [@fondaco/wallet-sdk](packages/wallet-sdk/README.md): `SwapClient` (quote, accept, execute, track, swap, receipts, privacy levels, disclosure records, limit offers), its errors, demo mode
+- [@fondaco/solver-sdk](packages/solver-sdk/README.md): `RelayClient`, `serveRelay`, `serveQuotes`, `webhookPricer`, `MakerSolver`, `MockRelay`, the `fondaco-solver` CLI
+- [@fondaco/connector](packages/connector/README.md): Midnight dApp connector 4: detecting and connecting wallets, profiles, error mapping
+- [@fondaco/protocol](packages/protocol/README.md): offer files (MIP-0005), the RFQ envelope and its signatures, receipts, relay messages
+- [@fondaco/ledger-kit](packages/ledger-kit/README.md): the ledger-9 WASM: wallets, transaction shapes, the leg check, provers, the indexer client
+- [@fondaco/devnet](packages/devnet/README.md): a local single-node chain for development and tests
+
+## Guides
+
+- [Integration guide](docs/wallet-sdk.md): app registration, app fees and the channel share, the embed snippet, what wallets need
+- [Solver programme](docs/solver-programme.md): admission (KYB, bond, dry run), reputation, penalties
+- [Privacy levels](docs/privacy-levels.md): public, shielded, compliant
+- [RFQ envelope (MIP draft)](docs/mip-draft-rfq-envelope.md): the signed quote, the attestation and the checks a client makes
+- [Test vectors](schemas/README.md): what every implementation of the envelope must reproduce
+
+## Agent skills
+
+- [fondaco-wallet-sdk](skills/fondaco-wallet-sdk/SKILL.md): integrating swaps into a wallet or app
+- [fondaco-solver-sdk](skills/fondaco-solver-sdk/SKILL.md): building and gate-checking a solver
